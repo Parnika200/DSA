@@ -1,6 +1,6 @@
 """
 merge sort divides array into half until there is one element
-in each arrat.
+in each array.
 then it merges those elements in sorted order.
 
 uses divide and conquer
