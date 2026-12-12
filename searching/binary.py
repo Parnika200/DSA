@@ -1,4 +1,4 @@
-a=[10,20,30,50,60]
+a=[10,20,30,50,60] # only works on sorted array
 t=20
 
 left=0
