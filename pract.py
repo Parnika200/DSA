@@ -19,6 +19,7 @@ class Stack:
         while temp:
             print(temp.data)
             temp=temp.next
+    
 
 s=Stack()
 s.push(Node(10))
